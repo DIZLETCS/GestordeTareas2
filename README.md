@@ -106,7 +106,7 @@ Este sistema está pensado para:
 
 ## 👤 Autor
 
-Desarrollado por Ezequiel Elizalde
+Desarrollado por DIZLE
 
 ---
 
